@@ -15,9 +15,9 @@ Carely is a calm, 100% offline personal health companion that helps you stay on 
 
 ## Screenshots
 
-| Home & SOS | Dose History | PDF & CSV Reports | Profile & Contacts |
-| :---: | :---: | :---: | :---: |
-| ![Home](./screenshot_1_home.jpg) | ![History](./screenshot_2_history.jpg) | ![Reports](./screenshot_3_reports.jpg) | ![Profile](./screenshot_4_profile.jpg) |
+| Home & SOS | Dose History | PDF & CSV Reports |
+| :---: | :---: | :---: |
+| ![Home](./screenshot_1_home.jpg) | ![History](./screenshot_2_history.jpg) | ![Reports](./screenshot_3_reports.jpg) |
 
 ---
 
