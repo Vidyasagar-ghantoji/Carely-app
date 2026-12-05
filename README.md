@@ -45,6 +45,3 @@ https://gist.github.com/tinyappstudiohq/dbbe69c20b516de058a585ab01434944
 
 ## Contact & Feedback
 Email: **tinyappstudiohq@gmail.com**
-
-## Contact & Feedback
-Email: **tinyappstudiohq@gmail.com**
