@@ -1,16 +1,15 @@
 ![Carely Banner](./feature_graphic_1024x500.png)
 
-# Carely — Medication, Doctor Visit & Hydration Reminder (Android)
+# Carely: Medication, Doctor Visit & Hydration Reminder (Android)
 
-**Version:** 1.2 (Build 4) · **Package:** `com.carely.wellness` · **100% Offline**
+**Version:** 1.2 (Build 5) · **Package:** `com.carely.wellness` · **100% Offline**
 
-Carely is a calm, 100% offline personal health companion that helps you stay on top of daily medications, doctor visits, and hydration—with all data stored privately on your device.
+Carely is a calm, 100% offline personal health companion that helps you stay on top of daily medications, doctor visits, and hydration, with all data stored privately on your device.
 
 ---
 
 ## Download
 👉 **[Download Carely v1.2 APK](./Carely-v1.2.apk?raw=true)**
-
 
 ---
 
@@ -24,14 +23,14 @@ Carely is a calm, 100% offline personal health companion that helps you stay on 
 
 ## Short Demo Video
 
-
-
 https://github.com/user-attachments/assets/b6f747bc-cb2b-452c-bcc9-d75fa399614b
 
 ## Detailed Demo Video
 [![Watch Carely Demo on YouTube](https://img.youtube.com/vi/Sr3goBXH1Uk/hqdefault.jpg)](https://youtu.be/Sr3goBXH1Uk)
 
 🎥 **[Watch Carely App Demo on YouTube](https://youtu.be/Sr3goBXH1Uk)**
+
+---
 
 ## How to Install on Android
 1. Tap **[Download Carely v1.2 APK](./Carely-v1.2.apk?raw=true)** on your Android phone.
@@ -47,12 +46,13 @@ https://github.com/user-attachments/assets/b6f747bc-cb2b-452c-bcc9-d75fa399614b
 - **Medication Reminders:** Daily or custom schedules with soothing chimes and one-tap **Take** / **Snooze** actions.
 - **Dose History & Reports:** 7/14/30-day or custom calendar ranges with shareable **PDF & CSV** adherence reports.
 - **Doctor Visits & Prescriptions:** Track appointments and attach prescription photos or PDFs locally.
-- **Daily Hydration:** Daytime water reminders (8 AM – 9 PM) with a personalized BMI-based water goal.
+- **Daily Hydration:** Daytime water reminders (8 AM - 9 PM) with a personalized BMI-based water goal.
 - **Emergency SOS (Opt-in):** Slide to call your saved emergency contact, dial 112, or send an SMS with your live GPS link.
 - **Home Screen Widgets & Local Backups:** Quick dose check-in widget, SOS widget, and local JSON/CSV backups.
 
----**
-Privacy Policy :** 
+---
+
+## Privacy Policy
 https://gist.github.com/tinyappstudiohq/dbbe69c20b516de058a585ab01434944
 
 ## Contact & Feedback
