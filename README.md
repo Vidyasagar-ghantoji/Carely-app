@@ -12,12 +12,6 @@ Carely is a calm, 100% offline personal health companion that helps you stay on 
 👉 **[Download Carely v1.2 APK](./Carely-v1.2.apk?raw=true)**
 
 
-
-## Detailed Demo Video
-[![Watch Carely Demo on YouTube](https://img.youtube.com/vi/Sr3goBXH1Uk/hqdefault.jpg)](https://youtu.be/Sr3goBXH1Uk)
-
-🎥 **[Watch Carely App Demo on YouTube](https://youtu.be/Sr3goBXH1Uk)**
-
 ---
 
 ## Screenshots
@@ -28,13 +22,16 @@ Carely is a calm, 100% offline personal health companion that helps you stay on 
 
 ---
 
-## Demo Video
+## Short Demo Video
 
 
 
 https://github.com/user-attachments/assets/b6f747bc-cb2b-452c-bcc9-d75fa399614b
 
+## Detailed Demo Video
+[![Watch Carely Demo on YouTube](https://img.youtube.com/vi/Sr3goBXH1Uk/hqdefault.jpg)](https://youtu.be/Sr3goBXH1Uk)
 
+🎥 **[Watch Carely App Demo on YouTube](https://youtu.be/Sr3goBXH1Uk)**
 
 ## How to Install on Android
 1. Tap **[Download Carely v1.2 APK](./Carely-v1.2.apk?raw=true)** on your Android phone.
