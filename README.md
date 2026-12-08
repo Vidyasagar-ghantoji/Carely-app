@@ -2,14 +2,14 @@
 
 # Carely: Medication, Doctor Visit & Hydration Reminder (Android)
 
-**Version:** 1.2 (Build 9) · **Package:** `com.carely.wellness` · **100% Offline**
+**Version:** 1.2 (Build 12) · **Package:** `com.carely.wellness` · **100% Offline**
 
 Carely is a calm, 100% offline personal health companion that helps you stay on top of daily medications, doctor visits, and hydration, with all data stored privately on your device.
 
 ---
 
 ## Download
-👉 **[Download Carely v1.2 APK (Build 9)](./Carely-v1.2.apk?raw=true)**
+👉 **[Download Carely v1.2 APK (Build 12)](./Carely-v1.2.apk?raw=true)**
 
 ---
 
@@ -33,7 +33,7 @@ https://github.com/user-attachments/assets/b6f747bc-cb2b-452c-bcc9-d75fa399614b
 ---
 
 ## How to Install on Android
-1. Tap **[Download Carely v1.2 APK (Build 9)](./Carely-v1.2.apk?raw=true)** on your Android phone.
+1. Tap **[Download Carely v1.2 APK (Build 12)](./Carely-v1.2.apk?raw=true)** on your Android phone.
 2. Open **`Carely-v1.2.apk`** from your **Notifications** or **Files / Downloads** app.
 3. If Android asks *"Your phone currently isn't allowed to install unknown apps from this source"*:
    - Tap **Settings** → turn ON **Allow from this source** → go back and tap **Install**.
